@@ -379,32 +379,36 @@ nav { width: 100%; justify-content: center; margin-bottom: 10px; }
 <!-- WhatsApp Submission Script -->
 <script>
 document.getElementById("whatsappForm").addEventListener("submit", function(event) {
-// Prevent the form from reloading the page
-event.preventDefault();
+    // Prevent the form from reloading the page
+    event.preventDefault();
 
-// Collect Data from Form Inputs
-let studentName = document.getElementById("studentName").value.trim();
-let rollNumber = document.getElementById("rollNumber").value.trim();
-let motherName = document.getElementById("motherName").value.trim();
-let schoolName = document.getElementById("schoolName").value.trim();
-let admitCard = document.getElementById("admitCard").value.trim();
-let boardState = document.getElementById("boardState").value;
-let stream = document.getElementById("stream").value;
-let subjects = document.getElementById("subjects").value.trim();
+    // Collect Data from Form Inputs
+    let studentName = document.getElementById("studentName").value.trim();
+    let rollNumber = document.getElementById("rollNumber").value.trim();
+    let motherName = document.getElementById("motherName").value.trim();
+    let schoolName = document.getElementById("schoolName").value.trim();
+    let admitCard = document.getElementById("admitCard").value.trim();
+    let boardState = document.getElementById("boardState").value;
+    let stream = document.getElementById("stream").value;
+    let subjects = document.getElementById("subjects").value.trim();
 
-// Structure the Message for WhatsApp
-let whatsappMessage = *New Verification Request*\n\n +
-*Student Name:* ${studentName}\n+Roll Number:${rollNumber}\n +
-*Mother's Name:* ${motherName}\n+School Name:${schoolName}\n +
-*Admit Card No:* ${admitCard ? admitCard : "N/A"}\n+Board:${boardState}\n +
-*Stream:* ${stream}\n+Subjects:${subjects}\n;
+    // Structure the Message for WhatsApp
+    let whatsappMessage = `*New Verification Request*\n\n` +
+    `*Student Name:* ${studentName}\n` +
+    `*Roll Number:* ${rollNumber}\n` +
+    `*Mother's Name:* ${motherName}\n` +
+    `*School Name:* ${schoolName}\n` +
+    `*Admit Card No:* ${admitCard ? admitCard : "N/A"}\n` +
+    `*Board:* ${boardState}\n` +
+    `*Stream:* ${stream}\n` +
+    `*Subjects:* ${subjects}`;
 
-// Your WhatsApp Number
-let phoneNumber = "918233113983";
+    // Your WhatsApp Number
+    let phoneNumber = "918233113983";
 
-// Create URL and open in new tab
-let whatsappURL = https://wa.me/${phoneNumber}?text=${encodeURIComponent(whatsappMessage)};
-window.open(whatsappURL, "_blank");
+    // Create URL and open in new tab
+    let whatsappURL = `https://wa.me/${phoneNumber}?text=${encodeURIComponent(whatsappMessage)}`;
+    window.open(whatsappURL, "_blank");
 });
 </script>
 </body>
