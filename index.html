@@ -83,21 +83,6 @@ transition: color 0.3s;
 
 nav a:hover, nav a.active { color: var(--accent-gold); }
 
-.btn-whatsapp {
-background-color: #25D366;
-color: var(--white);
-padding: 8px 15px;
-border: none;
-border-radius: 4px;
-font-weight: 600;
-cursor: pointer;
-text-decoration: none;
-font-size: 14px;
-display: flex;
-align-items: center;
-gap: 8px;
-}
-
 /* --- Hero Section --- */
 .hero {
 background-color: var(--primary-dark);
@@ -224,9 +209,6 @@ nav { width: 100%; justify-content: center; margin-bottom: 10px; }
 <a href="#services">Services</a>
 <a href="#guidelines">Guidelines</a>
 </nav>
-<a href="https://wa.me/918233113983" target="_blank" class="btn-whatsapp">
-<i class="fa-brands fa-whatsapp"></i> WhatsApp Support
-</a>
 </header>
 
 <!-- Hero Section -->
@@ -300,7 +282,7 @@ nav { width: 100%; justify-content: center; margin-bottom: 10px; }
 </select>
 </div>
 
-<!-- Subjects (Changed to Text Input) -->
+<!-- Subjects -->
 <div class="input-group">
 <label><i class="fa-solid fa-book"></i> Enter Subjects</label>
 <input type="text" id="subjects" placeholder="E.g. Hindi, English, Math..." required>
@@ -371,7 +353,7 @@ nav { width: 100%; justify-content: center; margin-bottom: 10px; }
 <div class="info-card">
 <i class="fa-solid fa-headset"></i>
 <h4>24/7 Priority Support</h4>
-<p>We don't leave you in the dark. From the moment you submit your request until the final report is delivered, our dedicated WhatsApp support team is available to assist you.</p>
+<p>We don't leave you in the dark. From the moment you submit your request until the final report is delivered, our dedicated support team is available to assist you.</p>
 </div>
 </div>
 </section>
@@ -403,7 +385,7 @@ document.getElementById("whatsappForm").addEventListener("submit", function(even
     `*Stream:* ${stream}\n` +
     `*Subjects:* ${subjects}`;
 
-    // Your WhatsApp Number
+    // YAHAN AAPKA NUMBER CONNECTED HAI (Your WhatsApp Number)
     let phoneNumber = "918233113983";
 
     // Create URL and open in new tab
